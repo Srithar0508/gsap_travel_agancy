@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- gsap CDN -->
+     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+<!-- Lenis Smooth Scroll (CDN) -->
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script> 
+</head>
+<body>
+    <nav>
+        <div id="title"><h1>Travel Agancy</h1></div>
+<div class="nav-group">
+    <a href="#sec-2" class="bounce nav-link">ABOUT</a>
+    <a href="#sec-3" class="bounce nav-link">FEATURES</a>
+    <a href="#sec-4" class="bounce nav-link">CONTACT</a>
+</div>
+    </nav>
+    <section id="sec-1">
+
+        <!-- left -->
+         <div id="left">
+            <img id="plane" src="gsap_travel_plane_image.png" alt="">
+         </div>
+         <!-- right -->
+          <div id="right">
+            <div style="width: 100%;"><h1 class="fadeup">Traverse Tours</h1></div>
+            <p class="fadeup">Embark on a journey of discovery and</p>
+            <p class="fadeup">excitement with Traverse Tours. We're not</p>
+            <p class="fadeup">just another travel agency; we're your</p>
+            <p class="fadeup">partners in exploration, dedicated to</p>
+            <p class="fadeup">crafting unforgettable experiences that</p>
+            <p class="fadeup">leave you breathless and inspired.</p>                    
+          </div>
+    </section>
+    <section id="sec-2">
+        <!-- left -->
+          <div id="right">
+            <div style="width: 100%;"><h1 class="fadeup">About US</h1></div>
+            <p class="sramble-text small-text"></p>
+          </div>
+    </section>
+    
+<section id="sec-3">
+    <div class="sec3-left"></div>
+    
+    <div class="sec3-right">
+        <div style="width: 100%;"><h1 class="fadeup">FEATURES</h1></div>
+
+        <p class="fadeup small-text">✈️ Customized Travel Packages - Tailored itineraries designed to match your unique preferences, budget, and travel style for both leisure and business trips.</p>
+
+        <p class="fadeup small-text">🌍 Global Destinations - Access to hundreds of domestic and international destinations with expert local knowledge and exclusive partnerships worldwide.</p>
+
+        <p class="fadeup small-text">🏨 Complete Travel Solutions - End-to-end services including flights, accommodations, transfers, visa assistance, travel insurance, and 24/7 customer support.</p>
+
+        <p class="fadeup small-text">🎯 MICE Services - Professional management of Meetings, Incentives, Conferences, and Events.</p>
+
+        <p class="fadeup small-text">💰 Competitive Pricing - Best rates guaranteed with transparent pricing.</p>
+
+        <p class="fadeup small-text">⭐ Quality & Reliability - Carefully vetted partners and quality assurance.</p>
+    </div>
+</section>
+
+        <section id="sec-4">
+    <div id="right">
+        <div style="width: 100%;">
+            <h1 class="fadeup">Contact Us</h1>
+        </div>
+
+        <form id="contactForm" class="contact-form fadeup">
+            
+            <div class="form-group">
+                <input type="text" placeholder="Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="form-group">
+                <input type="tel" placeholder="Contact Number" required>
+            </div>
+
+            <div class="form-group">
+                <input type="date" required>
+            </div>
+
+            <div class="form-group captcha-box">
+                <span id="captchaText"></span>
+                <input type="text" id="captchaInput" placeholder="Enter Captcha" required>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+
+        </form>
+    </div>
+</section>
+    <script src="script.js"></script>
+</body>
+</html>

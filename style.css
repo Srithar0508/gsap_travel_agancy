@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF4ED;
+}
+
+h1 {
+    color: #052a4d;
+    font-family: 'DM Sans';
+    font-size: 3rem;
+    padding-left: 5%;
+    padding-top: 5%;
+}
+
+h2 {
+    color: #0f81ef;
+}
+
+nav {
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#sec-1 {
+    background-image: url(gsap_travel_bg_image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+    width: 100%;
+    display: flex;
+}
+
+#title {
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+
+.nav-group {
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-group a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-family: 'Poppins';
+    color: #052a4d;
+    font-weight: 500;
+}
+
+#left {
+    width: 50%;
+    height: 100%;
+}
+
+#right {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+    overflow-x: hidden;
+
+    & h1 {
+        color: #0f81ef;
+        font-size: 5rem;
+    }
+}
+
+p {
+    font-size: 1.8rem;
+    font-family: 'Poppins';
+    width: 90%;
+}
+
+.small-text {
+    font-size: 1.05rem;
+    font-family: 'Poppins';
+    width: 90%;
+}
+
+#sec-2 {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+#sec-3 {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.sec3-left {
+    width: 50%;
+    height: 100%;
+}
+
+.sec3-right {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+}
+
+.sec3-right h1 {
+    color: #0f81ef;
+    font-size: 5rem;
+}
+
+/* ================= CONTACT FORM ================= */
+
+#sec-4 {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 2rem;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 2px solid #0f81ef;
+    outline: none;
+    font-size: 1rem;
+    font-family: 'Poppins';
+    background-color: white;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #052a4d;
+    transform: scale(1.02);
+}
+
+.captcha-box {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+#captchaText {
+    background: #0f81ef;
+    color: white;
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-family: 'DM Sans';
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background: #0f81ef;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    font-family: 'Poppins';
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: #052a4d;
+    transform: translateY(-3px);
+}
